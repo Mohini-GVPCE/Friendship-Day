@@ -1,0 +1,300 @@
+/* ===========================
+   FRIENDSHIP MEMORY BOOK
+   style.css
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#87CEEB,#F8C8DC);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+
+/* ===========================
+   Floating Hearts
+=========================== */
+
+.hearts{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    top:0;
+
+    left:0;
+
+    pointer-events:none;
+}
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-100px;
+
+    font-size:28px;
+
+    animation:float 12s linear infinite;
+
+    opacity:.8;
+}
+
+.hearts span:nth-child(1){
+
+    left:10%;
+
+    animation-delay:0s;
+}
+
+.hearts span:nth-child(2){
+
+    left:25%;
+
+    animation-delay:2s;
+}
+
+.hearts span:nth-child(3){
+
+    left:40%;
+
+    animation-delay:4s;
+}
+
+.hearts span:nth-child(4){
+
+    left:60%;
+
+    animation-delay:6s;
+}
+
+.hearts span:nth-child(5){
+
+    left:75%;
+
+    animation-delay:8s;
+}
+
+.hearts span:nth-child(6){
+
+    left:90%;
+
+    animation-delay:10s;
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:0;
+    }
+
+    20%{
+
+        opacity:1;
+    }
+
+    100%{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+    }
+}
+
+
+/* ===========================
+      BOOK
+=========================== */
+
+.cover{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.book{
+
+    width:500px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+    animation:fade 1.5s;
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+.book h3{
+
+    color:#0d6efd;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+}
+
+.book h1{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:58px;
+
+    color:#ff4d6d;
+
+    margin-bottom:10px;
+}
+
+.book h2{
+
+    color:#555;
+
+    margin-bottom:25px;
+}
+
+.book p{
+
+    font-size:18px;
+
+    color:#555;
+
+    line-height:32px;
+
+    margin-bottom:35px;
+}
+
+
+/* ===========================
+      BUTTON
+=========================== */
+
+button{
+
+    background:#0d6efd;
+
+    color:white;
+
+    border:none;
+
+    padding:16px 35px;
+
+    font-size:18px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+button:hover{
+
+    background:#084298;
+
+    transform:scale(1.08);
+}
+
+
+/* ===========================
+      FOOTER
+=========================== */
+
+footer{
+
+    position:absolute;
+
+    bottom:20px;
+
+    width:100%;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:17px;
+
+    letter-spacing:1px;
+}
+
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:600px){
+
+.book{
+
+    width:90%;
+
+    padding:30px;
+}
+
+.book h1{
+
+    font-size:42px;
+}
+
+.book p{
+
+    font-size:16px;
+}
+
+button{
+
+    width:100%;
+}
+
+}

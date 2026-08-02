@@ -1,0 +1,287 @@
+/* ==========================
+   PAGE 4 - LOVE LETTER STYLE
+========================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ffd6e7,#ffe9c9);
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+/* Main Letter Container */
+
+.letter-page{
+
+    width:750px;
+
+    background:#fffaf0;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+
+    animation:openLetter 1.2s ease;
+
+}
+
+
+
+@keyframes openLetter{
+
+    from{
+
+        opacity:0;
+
+        transform:rotateY(90deg);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:rotateY(0);
+
+    }
+
+}
+
+
+
+/* Heading */
+
+.letter-page h1{
+
+    color:#e84393;
+
+    font-size:35px;
+
+}
+
+
+
+.letter-page h2{
+
+    color:#ff4d6d;
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Photo */
+
+.photo-frame{
+
+    width:250px;
+
+    background:white;
+
+    padding:12px;
+
+    margin:20px auto;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+    transform:rotate(-3deg);
+
+    transition:0.4s;
+
+}
+
+
+
+.photo-frame:hover{
+
+    transform:rotate(0deg) scale(1.05);
+
+}
+
+
+
+.photo-frame img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+
+
+/* Letter Paper */
+
+.letter{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:inset 0 0 20px rgba(0,0,0,0.08);
+
+    text-align:left;
+
+}
+
+
+
+.letter p{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:24px;
+
+    line-height:38px;
+
+    color:#5c3d2e;
+
+}
+
+
+
+/* Highlight Proposal */
+
+.letter strong{
+
+    color:#e84393;
+
+    font-size:26px;
+
+}
+
+
+
+/* Buttons */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:35px;
+
+}
+
+
+
+.buttons a{
+
+    text-decoration:none;
+
+}
+
+
+
+.buttons button{
+
+    background:#e84393;
+
+    color:white;
+
+    padding:13px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+.buttons button:hover{
+
+    background:#c2185b;
+
+    transform:scale(1.1);
+
+}
+
+
+/* Decoration */
+
+.letter-page::before{
+
+    content:"🌹 💖 ✨";
+
+    position:fixed;
+
+    top:20px;
+
+    right:30px;
+
+    font-size:30px;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:750px){
+
+    .letter-page{
+
+        width:90%;
+
+        padding:25px;
+
+    }
+
+
+    .letter p{
+
+        font-size:20px;
+
+        line-height:32px;
+
+    }
+
+
+    .buttons{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+}

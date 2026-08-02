@@ -1,0 +1,308 @@
+/* ==========================
+   PAGE 1 - MEMORY BOOK STYLE
+========================== */
+
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ffe6f0,#cceeff);
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+/* Main Memory Page */
+
+.memory-page{
+
+    width:700px;
+
+    background:#fffdf5;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+
+    animation:fadeIn 1s ease;
+
+}
+
+
+
+/* Page Animation */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* Headings */
+
+.memory-page h1{
+
+    color:#0984e3;
+
+    font-size:35px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.memory-page h2{
+
+    color:#ff4d6d;
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Photo Frame */
+
+.photo-frame{
+
+    width:300px;
+
+    background:white;
+
+    padding:12px;
+
+    margin:25px auto;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+
+    transform:rotate(-4deg);
+
+    transition:0.5s;
+
+}
+
+
+
+.photo-frame:hover{
+
+    transform:rotate(0deg) scale(1.05);
+
+}
+
+
+
+.photo-frame img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+}
+
+
+
+/* Memory Text */
+
+.memory-text{
+
+    font-size:18px;
+
+    color:#555;
+
+    line-height:32px;
+
+    margin-top:20px;
+
+}
+
+
+
+/* Buttons Area */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:35px;
+
+}
+
+
+
+.buttons a{
+
+    text-decoration:none;
+
+}
+
+
+
+.buttons button{
+
+    background:#0984e3;
+
+    color:white;
+
+    padding:13px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+.buttons button:hover{
+
+    background:#0652DD;
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* Floating Decoration */
+
+.floating{
+
+    position:fixed;
+
+    top:20px;
+
+    right:30px;
+
+    font-size:35px;
+
+    animation:bounce 2s infinite alternate;
+
+}
+
+
+
+@keyframes bounce{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:700px){
+
+
+    .memory-page{
+
+        width:90%;
+
+        padding:25px;
+
+    }
+
+
+    .memory-page h1{
+
+        font-size:28px;
+
+    }
+
+
+    .memory-page h2{
+
+        font-size:35px;
+
+    }
+
+
+    .photo-frame{
+
+        width:230px;
+
+    }
+
+
+    .photo-frame img{
+
+        height:230px;
+
+    }
+
+
+    .buttons{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+}
